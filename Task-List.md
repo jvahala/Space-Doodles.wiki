@@ -1,0 +1,6 @@
+Welcome to the Space-Doodles wiki!
+
+#Action Items (by 11/24)
+* Zach: Write up lab portion intro
+* Devin:
+* Josh: 
